@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.letsprintit/printit",
+  "title": "PrintIt — 3D-печать с доставкой по России",
+  "description": "Рассчитайте стоимость 3D-печати по STL или 3MF, выберите ПВЗ и отследите заказ в чате.",
+  "version": "1.0.0",
+  "websiteUrl": "https://letsprintit.ru/mcp/",
+  "repository": {
+    "url": "https://github.com/evevseev/printit-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://letsprintit.ru/printit-mark.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://letsprintit.ru/api/mcp"
+    }
+  ]
+}

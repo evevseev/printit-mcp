@@ -1,0 +1,5 @@
+# Only publish the documentation and remote server manifest.
+*
+!.gitignore
+!README.md
+!server.json
